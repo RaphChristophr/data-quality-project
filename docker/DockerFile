@@ -1,0 +1,15 @@
+# Gunakan image python
+FROM python:3.10-slim
+
+# Set working directory
+WORKDIR /app
+
+# Copy files
+COPY requirements.txt .
+RUN pip install -r requirements.txt
+
+COPY data/ ./data/
+COPY scripts/ ./scripts/
+
+# Jalankan cleaning + checking saat container run
+CMD ["bash", "-c", "python scripts/data_cleaner.py && python scripts/quality_checker.py"]

@@ -1,0 +1,22 @@
+📊 Data Quality Report
+======================
+
+🔴 Before Cleaning
+-----------------
+total_rows: 210
+missing_values_per_column: {'order_id': 0, 'customer_name': 0, 'email': 31, 'tanggal_pesanan': 0, 'product_id': 7, 'jumlah_barang': 0, 'harga': 0}
+duplicate_rows: 10
+valid_quantity_ratio: 0.6
+date_valid_ratio: 1.0
+unique_customers: 8
+unique_products: 11
+
+🟢 After Cleaning
+----------------
+total_rows: 117
+missing_values_per_column: {'order_id': 0, 'customer_name': 0, 'email': 0, 'tanggal_pesanan': 105, 'product_id': 0, 'jumlah_barang': 0, 'harga': 0}
+duplicate_rows: 0
+valid_quantity_ratio: 1.0
+date_valid_ratio: 0.1
+unique_customers: 8
+unique_products: 11
